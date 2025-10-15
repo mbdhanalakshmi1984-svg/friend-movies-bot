@@ -1,0 +1,5 @@
+pyrogram
+tgcrypto
+
+# Optional if you use a MongoDB cache later:
+# pymongo
